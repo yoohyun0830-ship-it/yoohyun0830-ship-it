@@ -201,21 +201,9 @@
 | 2026 | ![은상](https://img.shields.io/badge/은상-B1BBD3?style=flat-square) **교내 졸업작품 경진대회** | 강화학습 기반 배달 운영 전략 분석 및 의사결정 지원 시스템 |
 | 2026 | ![금상](https://img.shields.io/badge/금상-DCC58E?style=flat-square) **교내 게시판 구성 경진대회** | 교육과정·진로·주요 성과를 전달하기 위한 게시판 기획 및 정보 시각화 |
 
-<!-- ==================== GITHUB STATS ==================== -->
 
-## 🐾 GitHub Stats
-
-<div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=yoohyun0830-ship-it&show_icons=true&hide_border=true&bg_color=00000000&title_color=A89BCF&icon_color=9EB6DC&text_color=9999AA" alt="GitHub Stats"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoohyun0830-ship-it&layout=compact&hide_border=true&bg_color=00000000&title_color=A89BCF&text_color=9999AA" alt="Top Languages"/>
-<br/>
-<img width="75%" src="https://streak-stats.demolab.com?user=yoohyun0830-ship-it&hide_border=true&background=00000000&ring=A89BCF&fire=9EB6DC&currStreakLabel=A89BCF&sideLabels=9999AA&dates=9999AA&currStreakNum=A89BCF&sideNums=9EB6DC" alt="GitHub Streak"/>
-<br/>
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=yoohyun0830-ship-it&bg_color=00000000&color=A89BCF&line=9EB6DC&point=C5ACD9&area=true&hide_border=true" alt="Activity Graph"/>
-</div>
-
-<!-- ==================== PIXEL FOREST FOOTER ==================== -->
+<!-- ==================== FOOTER ==================== -->
 
 <div align="center">
-<img src="./pixel-forest-footer.gif" width="100%" alt="Lavender Pixel Forest"/>
+  <img src="./pixel-forest-footer%20(1).gif" width="100%" alt="Pixel Forest"/>
 </div>
