@@ -1,96 +1,221 @@
-<p align="center">
-  <img src="./yoohyun-banner.png" width="100%"
-       alt="YOOHYUN HEO · 라벤더빛 픽셀 숲 배너" />
-</p>
+<!-- ==================== BANNER ==================== -->
 
-<p align="center">
-  <strong>산업공학의 문제해결 역량을 소프트웨어 개발로 확장하는 개발자</strong>
-</p>
+<div align="center">
 
-<p align="center">
-  허유현 &nbsp;·&nbsp; 성결대학교 산업경영공학과 &nbsp;·&nbsp; Java / Spring Boot
-</p>
+<img src="./yoohyun-banner.png" width="100%" alt="YOOHYUN Banner"/>
 
-## 🌲 프로젝트
+### 🌷 산업공학의 문제해결 역량을 소프트웨어 개발로 확장하는 개발자
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img alt="정규 프로젝트 2 · 금융"
-           src="https://img.shields.io/badge/정규_프로젝트_Ⅱ-금융-527DA5?style=flat-square&labelColor=40556C" />
-      <h3>은행 사내 통합 업무 시스템</h3>
-      <p><small>26.11.24 ~ 진행 중</small></p>
-      <p><code>Python</code> <code>LightGBM</code> <code>Figma</code></p>
-      <p>은행 직원의 투자 자료 분석과 이상거래 검토를 지원하는 사내 업무 시스템입니다.</p>
-      <p><strong>담당</strong> · 업무 화면 및 DB 설계, 이상거래 탐지 모델 개발</p>
-      <p>신규 수신처 여부를 모델에 반영한 결과, 같은 검증 데이터에서 탐지한 이상거래는 485건에서 588건으로, 오경보는 318건에서 373건으로 늘었습니다.</p>
-      <p>
-        <a href="https://github.com/hyeon9654/regular-project-2">
-          <img src="https://img.shields.io/badge/GitHub-Repository-527DA5?style=flat-square&logo=github&logoColor=white&labelColor=40556C" alt="GitHub Repository" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <img alt="정규 프로젝트 1 · 제조"
-           src="https://img.shields.io/badge/정규_프로젝트_Ⅰ-제조-866BB2?style=flat-square&labelColor=524761" />
-      <h3>Q-FLOW</h3>
-      <p><small>26.09.15 ~ 26.10.15</small></p>
-      <p><code>Java</code> <code>Spring Boot</code> <code>MySQL</code> <code>React</code></p>
-      <p>가상 마스크팩 제조 라인의 공정 상태, 센서 측정값, 이상 조치 이력을 생산 LOT별로 조회하는 품질관리 시스템입니다.</p>
-      <p><strong>담당</strong> · 공정관리 백엔드 개발 및 React 화면 통합</p>
-      <p>공정 실행 이력을 조회하고 중단된 공정을 재개하는 기능을 구현했습니다.</p>
-      <p>
-        <a href="https://github.com/yoohyun0830-ship-it/Q_FLOW">
-          <img src="https://img.shields.io/badge/GitHub-Frontend-866BB2?style=flat-square&logo=github&logoColor=white&labelColor=524761" alt="Frontend Repository" />
-        </a>
-        <a href="https://github.com/ericj706/qflow_spring1">
-          <img src="https://img.shields.io/badge/GitHub-Backend-866BB2?style=flat-square&logo=github&logoColor=white&labelColor=524761" alt="Backend Repository" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img alt="졸업작품 · 물류"
-           src="https://img.shields.io/badge/졸업작품-물류-527DA5?style=flat-square&labelColor=40556C" />
-      <h3>강화학습 기반 배달 운영 최적화</h3>
-      <p><small>25.09.12 ~ 26.09.30</small></p>
-      <p><code>Q-learning</code> <code>시뮬레이션</code> <code>디지털 트윈</code></p>
-      <p>주문부터 배달까지의 과정을 시뮬레이션해 조리 시작 시점이 음식과 라이더의 대기시간에 미치는 영향을 분석했습니다.</p>
-      <p><strong>실험</strong> · 즉시 조리, 부분 조리, 배차 후 조리 전략을 비교하고 주방 공정과 라이더의 배달 현황을 실시간으로 시각화했습니다.</p>
-      <p>🏆 <strong>ICT AWARD KOREA 2026 장려상</strong></p>
-    </td>
-    <td width="50%" valign="top">
-      <img alt="미니 프로젝트 · 생활"
-           src="https://img.shields.io/badge/미니_프로젝트-생활-866BB2?style=flat-square&labelColor=524761" />
-      <h3>EcoCloset · 스마트 클로젯</h3>
-      <p><small>26.07.27 ~ 26.08.03</small></p>
-      <p><code>Java</code> <code>SQL</code></p>
-      <p>개인이 보유한 의류를 등록·관리하고, 활용하지 않는 옷의 재사용을 지원하는 스마트 옷장 서비스입니다.</p>
-      <p><strong>주요 기능</strong> · 회원 정보 관리 및 마이페이지</p>
-      <p>회원 정보의 조회·수정에 필요한 데이터 항목과 API를 정의하고, 마이페이지의 화면 흐름을 설계했습니다.</p>
-      <p>
-        <a href="https://github.com/seungy07/smart_-EcoCloset">
-          <img src="https://img.shields.io/badge/GitHub-Repository-866BB2?style=flat-square&logo=github&logoColor=white&labelColor=524761" alt="GitHub Repository" />
-        </a>
-      </p>
-    </td>
-  </tr>
+<img src="https://img.shields.io/badge/Backend-Development-A69ACD?style=flat-square"/>
+<img src="https://img.shields.io/badge/Industrial-Engineering-91ADD4?style=flat-square"/>
+<img src="https://img.shields.io/badge/Data-%26_AI-C5ACD9?style=flat-square"/>
+
+</div>
+
+<!-- ==================== ABOUT ME ==================== -->
+
+## 🌷 About Me
+
+안녕하세요! 소프트웨어 개발과 데이터 분석을 통해
+업무 프로세스를 이해하고 문제를 해결하는 개발자 허유현입니다.
+
+- 🌱 Java · Spring Boot 기반 백엔드 개발
+- 🏭 MES · ERP · 업무 시스템 개발에 관심
+- 📊 데이터 분석 및 AI 기술을 활용한 문제해결
+- 💌 Email : [yoohyun0830@gmail.com](mailto:yoohyun0830@gmail.com)
+
+<!-- ==================== TECH STACK ==================== -->
+
+## 🧸 Tech Stack
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=java,spring,python,mysql,postgres,react,js,git,github,docker,figma&perline=11"/>
+</div>
+
+| Category | Skills |
+|:---:|:---|
+| **Backend** | ![Java](https://img.shields.io/badge/Java-A89BCF?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-93A9D4?style=flat-square&logo=springboot&logoColor=white) ![JPA](https://img.shields.io/badge/JPA-B1A4D7?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-91B4C9?style=flat-square&logo=fastapi&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-94B8DD?style=flat-square&logo=react&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-D6BE88?style=flat-square&logo=javascript&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-D9A4AA?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-A3B3DE?style=flat-square&logo=css3&logoColor=white) |
+| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-91ACD1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-9CADD5?style=flat-square&logo=postgresql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-B8A7D9?style=flat-square) |
+| **AI & Data** | ![Python](https://img.shields.io/badge/Python-9CADD5?style=flat-square&logo=python&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-B0C6A8?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-D8B1A4?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-ADA1D1?style=flat-square&logo=pandas&logoColor=white) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-D5A2AC?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-9297BA?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-94B8DD?style=flat-square&logo=docker&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-C4AEDB?style=flat-square&logo=figma&logoColor=white) |
+
+<!-- ==================== PROJECTS ==================== -->
+
+## 🪻 Projects
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏦 Fink!</h3>
+<b>은행 사내 통합 업무 시스템</b>
+<br/>
+<img src="https://img.shields.io/badge/정규_프로젝트_2-B6A7DC?style=flat-square"/>
+<img src="https://img.shields.io/badge/진행_중-ADC7D9?style=flat-square"/>
+
+<blockquote>
+금융기업의 사내 업무와 이상거래 탐지 및 대응을 통합하는 업무 시스템
+</blockquote>
+
+<b>📅 Period</b> · 2026.11.24 ~ 진행 중
+<br/>
+<b>🛠 Tech Stack</b><br/>
+<code>Python</code> <code>LightGBM</code> <code>SQL</code> <code>Figma</code>
+
+<p><b>🌱 My Role</b></p>
+<ul>
+<li>UX/UI 설계</li>
+<li>데이터베이스 설계</li>
+<li>FDS 이상거래 탐지 모델 개발</li>
+</ul>
+
+<b>🔗 Links</b><br/>
+<a href="https://github.com/hyeon9654/regular-project-2">
+<img src="https://img.shields.io/badge/Repository-A89BCF?style=flat-square&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🏭 Q-FLOW</h3>
+<b>제조공정 모니터링 및 품질관리 시스템</b>
+<br/>
+<img src="https://img.shields.io/badge/정규_프로젝트_1-9EB6DC?style=flat-square"/>
+<img src="https://img.shields.io/badge/팀_4명-B6A7DC?style=flat-square"/>
+
+<blockquote>
+실시간 제조공정 모니터링 및 LOT별 생산 이력과 품질관리 시스템
+</blockquote>
+
+<b>📅 Period</b> · 2026.09.15 ~ 2026.10.15
+<br/>
+<b>🛠 Tech Stack</b><br/>
+<code>Java</code> <code>Spring Boot</code> <code>JPA</code> <code>MySQL</code> <code>React</code>
+
+<p><b>🌱 My Role</b></p>
+<ul>
+<li>공정관리 백엔드 개발</li>
+<li>REST API 설계 및 구현</li>
+<li>React 화면 통합</li>
+</ul>
+
+<b>🔗 Links</b><br/>
+<a href="https://github.com/yoohyun0830-ship-it/Q_FLOW">
+<img src="https://img.shields.io/badge/Repository-9EB6DC?style=flat-square&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/ericj706/qflow_spring1">
+<img src="https://img.shields.io/badge/Backend-A89BCF?style=flat-square&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<h3>🛵 Delivery Twin</h3>
+<b>강화학습 기반 배달 운영 최적화 시스템</b>
+<br/>
+<img src="https://img.shields.io/badge/졸업작품-C1AEDC?style=flat-square"/>
+<img src="https://img.shields.io/badge/ICT_AWARD_KOREA_장려상-D9BD92?style=flat-square"/>
+<img src="https://img.shields.io/badge/교내_졸업작품_은상-B1BBD3?style=flat-square"/>
+
+<blockquote>
+주문·조리·배차·배송 과정을 디지털 트윈으로 모델링하고 강화학습을 활용하여 조리 전략별 배달 운영 효율을 분석하는 의사결정 지원 시스템
+</blockquote>
+
+<b>📅 Period</b> · 2025.09.12 ~ 2026.09.30
+<br/>
+<b>🛠 Tech Stack</b><br/>
+<code>Python</code> <code>Q-Learning</code> <code>MDP</code> <code>Digital Twin</code>
+
+<p><b>🌱 Key Features</b></p>
+<ul>
+<li>주문·조리·배차·배송 과정 시뮬레이션</li>
+<li>Q-Learning 기반 조리 전략 비교</li>
+<li>음식 대기시간 및 라이더 대기시간 분석</li>
+<li>실시간 배달 운영 상태 시각화</li>
+</ul>
+
+<b>🏆 Awards</b>
+<ul>
+<li>ICT AWARD KOREA 2026 장려상</li>
+<li>교내 졸업작품 경진대회 은상</li>
+</ul>
+
+<!-- 졸업작품 GitHub 링크 추가 -->
+
+</td>
+</tr>
 </table>
 
-## 🌱 기술 스택
+<!-- ==================== ENGINEERING ==================== -->
 
-**Backend & Database**  
-![Java](https://img.shields.io/badge/Java-775C9E?style=flat-square)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-775C9E?style=flat-square&logo=springboot&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-775C9E?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-775C9E?style=flat-square&logo=mysql&logoColor=white)
+## 🧩 Engineering Experience
 
-**Frontend & Design**  
-![React](https://img.shields.io/badge/React-496F96?style=flat-square&logo=react&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-496F96?style=flat-square&logo=javascript&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-496F96?style=flat-square&logo=figma&logoColor=white)
+### 🏦 Fink! — 이상거래 탐지 모델 개발
 
-**Data & ML**  
-![Python](https://img.shields.io/badge/Python-446E69?style=flat-square&logo=python&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-446E69?style=flat-square)
+> 금융거래 데이터를 활용한 이상거래 탐지 모델 설계 및 성능 개선
+
+- **데이터 전처리:** 학습·검증 데이터 간 중복 및 데이터 누수 가능성 점검
+- **파생변수 설계:** 신규 수신처 여부와 거래 이력을 활용한 이상거래 탐지 변수 설계
+- **모델 개발:** LightGBM 기반 이진분류 모델 구현 및 성능 비교
+- **성능 개선:** 신규 수신처 여부를 반영하여 이상거래 탐지 건수를 485건에서 588건으로 개선
+
+| Metric | 기존 모델 | 개선 모델 |
+|:---|---:|---:|
+| 이상거래 탐지 | 485 | **588** |
+| 미탐지 | 1,748 | **1,645** |
+| 오경보 | 318 | 373 |
+| Recall | 21.72% | **26.33%** |
+
+> 탐지 성능 향상과 오경보 증가 간의 Trade-off를 고려하여 추가 실험 진행 중
+
+### 🏭 Q-FLOW — 공정관리 백엔드 개발
+
+> 제조공정의 업무 규칙과 데이터 흐름을 반영한 백엔드 시스템 구현
+
+- **데이터 구조 설계:** 생산 배치, 공정 실행, 센서 기록을 구분하여 공정별 이력 추적
+- **업무 로직 구현:** 이상 알람 조치 상태 및 품질검사 결과에 따른 공정 재개 조건 검증
+- **API 설계:** Entity와 DTO를 분리하여 데이터 관리 구조와 API 응답 구조 구분
+- **화면 연동:** React 기반 공정관리 화면과 REST API 연동 및 프론트엔드 통합
+
+📄 **Core Code** : `Process_execution_Service.java`
+
+### 🛵 Delivery Twin — 배달 운영 전략 분석
+
+> 산업공학적 문제해결 방법과 강화학습을 활용한 배달 운영 전략 분석
+
+- **문제 정의:** 조리 시작 시점에 따른 음식과 라이더 대기시간의 상충 관계 분석
+- **모델링:** 주문부터 배송까지의 운영 과정을 시뮬레이션 환경으로 구현
+- **강화학습:** Q-Learning 기반 즉시 조리, 부분 조리, 배차 후 조리 전략 비교
+- **성과 분석:** 음식 대기시간, 라이더 대기시간, 주문 완료시간을 기반으로 운영 전략 평가
+
+<!-- ==================== AWARDS ==================== -->
+
+## 🏆 Awards & Achievements
+
+| Year | Awards | Description |
+|:---:|:---|:---|
+| 2026 | ![장려상](https://img.shields.io/badge/장려상-D4B29A?style=flat-square) **ICT AWARD KOREA 2026** | 디지털 트윈 및 강화학습 기반 배달 운영 최적화 시스템 개발 |
+| 2026 | ![은상](https://img.shields.io/badge/은상-B1BBD3?style=flat-square) **교내 졸업작품 경진대회** | 강화학습 기반 배달 운영 전략 분석 및 의사결정 지원 시스템 |
+| 2026 | ![금상](https://img.shields.io/badge/금상-DCC58E?style=flat-square) **교내 게시판 구성 경진대회** | 교육과정·진로·주요 성과를 전달하기 위한 게시판 기획 및 정보 시각화 |
+
+<!-- ==================== GITHUB STATS ==================== -->
+
+## 🐾 GitHub Stats
+
+<div align="center">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=yoohyun0830-ship-it&show_icons=true&hide_border=true&bg_color=00000000&title_color=A89BCF&icon_color=9EB6DC&text_color=9999AA" alt="GitHub Stats"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoohyun0830-ship-it&layout=compact&hide_border=true&bg_color=00000000&title_color=A89BCF&text_color=9999AA" alt="Top Languages"/>
+<br/>
+<img width="75%" src="https://streak-stats.demolab.com?user=yoohyun0830-ship-it&hide_border=true&background=00000000&ring=A89BCF&fire=9EB6DC&currStreakLabel=A89BCF&sideLabels=9999AA&dates=9999AA&currStreakNum=A89BCF&sideNums=9EB6DC" alt="GitHub Streak"/>
+<br/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=yoohyun0830-ship-it&bg_color=00000000&color=A89BCF&line=9EB6DC&point=C5ACD9&area=true&hide_border=true" alt="Activity Graph"/>
+</div>
+
+<!-- ==================== PIXEL FOREST FOOTER ==================== -->
+
+<div align="center">
+<img src="./pixel-forest-footer.gif" width="320" alt="Lavender Pixel Forest"/>
+</div>
