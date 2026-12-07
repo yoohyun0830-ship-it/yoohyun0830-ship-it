@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./yoohyun-benner.png" width="100%" alt="YOOHYUN HEO · 픽셀 숲 배너" />
+  <img src="./yoohyun-banner.png" width="100%" alt="YOOHYUN HEO · 픽셀 숲 배너" />
 </p>
 
 <p align="center">
