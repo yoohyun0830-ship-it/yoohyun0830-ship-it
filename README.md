@@ -16,8 +16,7 @@
 
 ## 🌷 About Me
 
-안녕하세요! 소프트웨어 개발과 데이터 분석을 통해
-업무 프로세스를 이해하고 문제를 해결하는 개발자 허유현입니다.
+안녕하세요! 소프트웨어 개발과 데이터 분석을 통해 업무 프로세스를 이해하고 문제를 해결하는 개발자 허유현입니다.
 
 - 🌱 Java · Spring Boot 기반 백엔드 개발
 - 🏭 MES · ERP · 업무 시스템 개발에 관심
@@ -110,6 +109,7 @@
 
 </td>
 </tr>
+
 <tr>
 <td colspan="2" valign="top">
 
@@ -217,5 +217,5 @@
 <!-- ==================== PIXEL FOREST FOOTER ==================== -->
 
 <div align="center">
-<img src="./pixel-forest-footer.gif" width="320" alt="Lavender Pixel Forest"/>
+<img src="./pixel-forest-footer.gif" width="100%" alt="Lavender Pixel Forest"/>
 </div>
